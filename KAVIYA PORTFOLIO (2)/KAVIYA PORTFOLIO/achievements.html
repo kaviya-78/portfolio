@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Achievements | Kaviya</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #f7971e, #ffd200);
+      color: #222;
+      scroll-behavior: smooth;
+    }
+
+    .navbar {
+      background-color: #1e3d59;
+    }
+
+    .nav-link {
+      color: #f0f0f0 !important;
+      font-weight: bold;
+    }
+
+    .nav-link:hover {
+      color: #ffd700 !important;
+    }
+
+    section {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      color: #1e3d59;
+    }
+
+    table {
+      background: white;
+      color: #000;
+      width: 90%;
+      max-width: 800px;
+      border-collapse: collapse;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 15px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #f9b234;
+      color: #fff;
+    }
+
+    tr:nth-child(even) {
+      background-color: #fff8dc;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2rem; }
+      table { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">KAVIYA</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="profile.html">Profile</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="interests.html">Interests</a></li>
+          <li class="nav-item"><a class="nav-link" href="calendar.html">Calendar</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+          <li class="nav-item"><a class="nav-link" href="map.html">Map</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <section>
+    <h1>My Achievements</h1>
+    <table>
+      <tr>
+        <th>Year</th>
+        <th>Event</th>
+        <th>Recognition</th>
+      </tr>
+      <tr>
+        <td>2023</td>
+        <td>Intercollege Webathon</td>
+        <td>Winner</td>
+      </tr>
+      <tr>
+        <td>2024</td>
+        <td>Design Sprint Challenge</td>
+        <td>Runner-up</td>
+      </tr>
+      <tr>
+        <td>2024</td>
+        <td>Hacktoberfest Contributions</td>
+        <td>Top Contributor</td>
+      </tr>
+    </table>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

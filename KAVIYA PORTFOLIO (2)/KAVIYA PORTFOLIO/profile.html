@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profile | Kaviya</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      scroll-behavior: smooth;
+      background: linear-gradient(to right, #00c9ff, #92fe9d);
+      color: #000;
+    }
+
+    .navbar {
+      background-color: #1e3d59;
+    }
+
+    .nav-link {
+      color: #f0f0f0 !important;
+      font-weight: bold;
+    }
+
+    .nav-link:hover {
+      color: #ffd700 !important;
+    }
+
+    section {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .profile-box {
+      background: rgba(255, 255, 255, 0.2);
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 800px;
+      width: 90%;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    .profile-info {
+      text-align: left;
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    .highlight {
+      font-weight: bold;
+      color: #1e3d59;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2rem; }
+      .profile-info { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">KAVIYA</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#">Profile</a></li>
+          <li class="nav-item"><a class="nav-link" href="achievements.html">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="interests.html">Interests</a></li>
+          <li class="nav-item"><a class="nav-link" href="calendar.html">Calendar</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+          <li class="nav-item"><a class="nav-link" href="map.html">Map</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <section>
+    <div class="profile-box">
+      <h1>My Profile</h1>
+      <div class="profile-info">
+        <p><span class="highlight">Name:</span> Kaviya S</p>
+        <p><span class="highlight">Education:</span> B.Tech CSE, 2nd Year</p>
+        <p><span class="highlight">College:</span> Knowledge Institute Of Technology,Tamil Nadu</p>
+        <p><span class="highlight">Email:</span> 2k23cse078.kiot.ac.in</p>
+        <p><span class="highlight">Phone:</span> 9384613907</p>
+        <p><span class="highlight">Languages:</span> English, Tamil, Telugu</p>
+        <p><span class="highlight">Skills:</span> HTML, CSS, JavaScript, UI/UX Design, Bootstrap, Canva</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
